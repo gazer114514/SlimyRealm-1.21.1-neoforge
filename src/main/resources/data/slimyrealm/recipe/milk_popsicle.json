@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "slimyrealm:popsicle"},
+    {"item": "minecraft:milk_bucket"}
+  ],
+  "result": {"id": "slimyrealm:milk_popsicle", "count": 1}
+}

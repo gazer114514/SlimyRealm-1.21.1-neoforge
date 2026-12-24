@@ -1,0 +1,20 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "slimyrealm:revival_recipe",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "slimyrealm:toxic_gel"
+    },
+    [
+      {"item": "minecraft:oxeye_daisy"},
+      {"item": "slimyrealm:pond_lily"}
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "slimyrealm:gel" },
+    { "item": "minecraft:lantern" },
+    { "item": "minecraft:lantern" },
+    { "item": "minecraft:lantern" },
+    { "item": "minecraft:lantern" },
+    { "item": "minecraft:lantern" },
+    { "item": "minecraft:lantern" },
+    { "item": "minecraft:lantern" },
+    { "item": "minecraft:lantern" }
+  ],
+  "result": { "id": "slimyrealm:moistureproof_lantern", "count": 8 }
+}

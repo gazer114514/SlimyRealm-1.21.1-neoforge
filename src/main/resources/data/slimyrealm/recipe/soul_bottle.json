@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "# #",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "slimyrealm:soul_glass"
+    }
+  },
+  "result": {
+    "id": "slimyrealm:soul_bottle",
+    "count": 3
+  }
+}

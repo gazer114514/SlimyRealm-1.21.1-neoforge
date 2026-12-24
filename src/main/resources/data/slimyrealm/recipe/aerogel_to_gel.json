@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "slimyrealm:aerogel"
+    }
+  ],
+  "result": {
+    "id": "slimyrealm:gel",
+    "count": 1
+  }
+}

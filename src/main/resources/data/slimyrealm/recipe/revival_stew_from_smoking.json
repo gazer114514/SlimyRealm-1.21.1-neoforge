@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "slimyrealm:revival_recipe"
+  },
+  "result": {
+    "id": "slimyrealm:revival_stew",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

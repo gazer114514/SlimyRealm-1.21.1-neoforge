@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "slimyrealm:ice_crystal_gel" },
+    { "item": "minecraft:arrow" },
+    { "item": "minecraft:arrow" },
+    { "item": "minecraft:arrow" },
+    { "item": "minecraft:arrow" },
+    { "item": "minecraft:arrow" },
+    { "item": "minecraft:arrow" },
+    { "item": "minecraft:arrow" },
+    { "item": "minecraft:arrow" }
+  ],
+  "result": { "id": "slimyrealm:frozen_arrow", "count": 8 }
+}

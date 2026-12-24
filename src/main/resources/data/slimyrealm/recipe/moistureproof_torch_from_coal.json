@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "slimyrealm:gel" },
+    { "item": "slimyrealm:gel" },
+    { "item": "minecraft:stick" },
+    { "item": "minecraft:stick" },
+    { "tag": "minecraft:coals" },
+    { "tag": "minecraft:coals" }
+  ],
+  "result": { "id": "slimyrealm:moistureproof_torch", "count": 8 }
+}

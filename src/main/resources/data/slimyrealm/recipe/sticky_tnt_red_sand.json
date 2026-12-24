@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "@#@",
+    "#@#",
+    "@#@"
+  ],
+  "key": {
+    "@": { "item": "slimyrealm:weathered_gel" },
+    "#": { "item": "minecraft:red_sand" }
+  },
+  "result": { "id": "slimyrealm:sticky_tnt", "count": 1 }
+}

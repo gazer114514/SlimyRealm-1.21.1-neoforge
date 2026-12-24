@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "slimyrealm:strong_revival_stew",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "slimyrealm:revival_stew"
+    },
+    {
+      "item": "slimyrealm:evil_sludge"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" F ", "GTG", " G "],
+  "key": {
+    "F": [{"item": "minecraft:blue_orchid"}, {"item": "minecraft:dandelion"}],
+    "G": {"item": "minecraft:gold_ingot"},
+    "T": {"item": "slimyrealm:toxic_gel"}
+  },
+  "result": {"id": "slimyrealm:growth_incense", "count": 1}
+}

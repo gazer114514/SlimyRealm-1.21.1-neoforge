@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {"item": "slimyrealm:deep_sea_diver"},
+  "addition": {"item": "minecraft:heart_of_the_sea"},
+  "result": {"id": "slimyrealm:sea_god_helmet"}
+}

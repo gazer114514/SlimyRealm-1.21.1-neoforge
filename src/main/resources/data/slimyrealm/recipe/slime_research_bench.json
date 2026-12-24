@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "gb",
+    "tc"
+  ],
+  "key": {
+    "g": { "item": "slimyrealm:gel" },
+    "b": { "item": "slimyrealm:soul_bottle" },
+    "t": { "item": "minecraft:crafting_table" },
+    "c": { "item": "minecraft:chest" }
+  },
+  "result": { "id": "slimyrealm:slime_research_bench", "count": 1 }
+}

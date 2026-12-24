@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "slimyrealm:ice_crystal_gel"
+    },
+    {
+      "item": "minecraft:beef"
+    }
+  ],
+  "result": {
+    "id": "slimyrealm:freeze_dried_beef",
+    "count": 1
+  }
+}

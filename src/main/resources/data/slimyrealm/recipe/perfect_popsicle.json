@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["&*&", "&@&", "&#&"],
+  "key": {
+    "&": {"item": "slimyrealm:aurora_gel"},
+    "*": {"item": "minecraft:diamond"},
+    "@": {"item": "minecraft:enchanted_golden_apple"},
+    "#": [
+      {"item": "slimyrealm:popsicle"},
+      {"item": "slimyrealm:milk_popsicle"},
+      {"item": "slimyrealm:fruit_popsicle"},
+      {"item": "slimyrealm:chocolate_popsicle"}
+    ]
+  },
+  "result": {"id": "slimyrealm:perfect_popsicle", "count": 1}
+}

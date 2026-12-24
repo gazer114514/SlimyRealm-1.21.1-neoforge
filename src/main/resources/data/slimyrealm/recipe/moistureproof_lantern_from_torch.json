@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iii",
+    "iti",
+    "iii"
+  ],
+  "key": {
+    "i": { "item": "minecraft:iron_nugget" },
+    "t": { "item": "slimyrealm:moistureproof_torch" }
+  },
+  "result": { "id": "slimyrealm:moistureproof_lantern", "count": 1 }
+}

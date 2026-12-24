@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["AAA", "AGA", "AAA"],
+  "key": {"A": {"item": "minecraft:arrow"}, "G": {"item": "slimyrealm:toxic_gel"}},
+  "result": {"id": "minecraft:tipped_arrow", "count": 8, "components": {"minecraft:potion_contents": "minecraft:poison"}}
+}

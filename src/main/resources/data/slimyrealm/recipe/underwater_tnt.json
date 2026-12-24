@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#*#",
+    "*@*",
+    "#*#"
+  ],
+  "key": {
+    "#": { "item": "minecraft:gunpowder" },
+    "*": { "item": "minecraft:iron_nugget" },
+    "@": { "item": "slimyrealm:hydrogel" }
+  },
+  "result": {
+    "id": "slimyrealm:underwater_tnt",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "slimyrealm:popsicle"},
+    [
+      {"item": "minecraft:apple"},
+      {"item": "minecraft:melon_slice"},
+      {"item": "minecraft:sweet_berries"},
+      {"item": "minecraft:glow_berries"}
+    ]
+  ],
+  "result": {"id": "slimyrealm:fruit_popsicle", "count": 1}
+}

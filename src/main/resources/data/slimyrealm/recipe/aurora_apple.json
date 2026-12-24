@@ -1,0 +1,16 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "slimyrealm:aurora_apple",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "slimyrealm:aurora_gel"
+    }
+  ]
+}

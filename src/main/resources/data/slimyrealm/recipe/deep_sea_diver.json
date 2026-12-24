@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "@#@",
+    "#h#",
+    "#d#"
+  ],
+  "key": {
+    "@": { "item": "minecraft:prismarine_shard" },
+    "#": { "item": "minecraft:prismarine_crystals" },
+    "h": { "tag": "slimyrealm:diving_helmets" },
+    "d": { "item": "minecraft:diamond" }
+  },
+  "result": { "id": "slimyrealm:deep_sea_diver", "count": 1 }
+}

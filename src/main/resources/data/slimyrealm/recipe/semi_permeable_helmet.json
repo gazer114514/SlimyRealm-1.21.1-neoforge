@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "key": {
+  "#": {
+   "item": "slimyrealm:hydrogel"
+  }
+ },
+ "result": {
+  "id": "slimyrealm:semi_permeable_helmet",
+  "count": 1
+ }
+}

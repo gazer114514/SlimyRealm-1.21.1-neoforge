@@ -1,0 +1,25 @@
+{
+  "category": "misc",
+  "result": {
+    "id": "slimyrealm:soul_incense",
+    "count": 1
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "IGI",
+    " I "
+  ],
+  "key": {
+    "D": [
+      {"item": "minecraft:oxeye_daisy"},
+      {"item": "slimyrealm:pond_lily"}
+    ],
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "slimyrealm:toxic_gel"
+    }
+  }
+}
