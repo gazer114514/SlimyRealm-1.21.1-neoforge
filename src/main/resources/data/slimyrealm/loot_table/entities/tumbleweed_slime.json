@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {"rolls": 1.0, "entries": [{"type": "minecraft:item", "name": "slimyrealm:weathered_gel", "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1.0, "max": 3.0}}]}]},
+    {"rolls": 1.0, "entries": [{"type": "minecraft:item", "name": "minecraft:stick", "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1.0, "max": 2.0}}]}]},
+    {"rolls": 1.0, "conditions": [{"condition": "minecraft:random_chance", "chance": 0.1}], "entries": [{"type": "minecraft:item", "name": "minecraft:sand"}]},
+    {"rolls": 1.0, "conditions": [{"condition": "minecraft:random_chance", "chance": 0.05}], "entries": [{"type": "minecraft:item", "name": "minecraft:emerald"}]},
+    {"rolls": 1.0, "conditions": [{"condition": "minecraft:random_chance", "chance": 0.02}], "entries": [{"type": "minecraft:item", "name": "minecraft:gold_ingot"}]}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "slimyrealm:ore_gel",
+          "functions": [
+            {"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1.0, "max": 3.0}}
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1.0,
+      "conditions": [{"condition": "minecraft:random_chance", "chance": 0.2}],
+      "entries": [{"type": "minecraft:item", "name": "minecraft:cobbled_deepslate"}]
+    },
+    {
+      "rolls": 1.0,
+      "conditions": [{"condition": "minecraft:random_chance", "chance": 0.2}],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:amethyst_shard",
+          "functions": [
+            {"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1.0, "max": 3.0}}
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1.0,
+      "conditions": [{"condition": "minecraft:random_chance", "chance": 0.2}],
+      "entries": [{"type": "minecraft:item", "name": "minecraft:raw_gold"}]
+    },
+    {
+      "rolls": 1.0,
+      "conditions": [{"condition": "minecraft:random_chance", "chance": 0.2}],
+      "entries": [{"type": "minecraft:item", "name": "minecraft:raw_iron"}]
+    }
+  ]
+}

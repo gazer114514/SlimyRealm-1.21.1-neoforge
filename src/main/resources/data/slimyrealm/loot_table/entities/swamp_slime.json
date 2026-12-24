@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {"rolls": 1.0, "entries": [{"type": "minecraft:item", "name": "slimyrealm:toxic_gel", "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1.0, "max": 3.0}}]}]},
+    {"rolls": 1.0, "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}], "entries": [{"type": "minecraft:alternatives", "children": [{"type": "minecraft:item", "name": "minecraft:red_mushroom", "weight": 1}, {"type": "minecraft:item", "name": "minecraft:brown_mushroom", "weight": 1}]}]},
+    {"rolls": 1.0, "conditions": [{"condition": "minecraft:random_chance", "chance": 0.1}], "entries": [{"type": "minecraft:item", "name": "minecraft:bone"}]},
+    {"rolls": 1.0, "conditions": [{"condition": "minecraft:random_chance", "chance": 0.01}], "entries": [{"type": "minecraft:item", "name": "minecraft:skeleton_skull"}]}
+  ]
+}
