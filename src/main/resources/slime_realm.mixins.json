@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cn.blockforge.generated.neoforgeworneoforgewo.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BrewingStandMixin", "PowderSnowBlockMixin", "PlayerPopsicleAttackMixin", "SandstriderMovementMixin", "ProjectileWeaponQuiverMixin"],
+  "client": ["PerfectPopsicleClickMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
