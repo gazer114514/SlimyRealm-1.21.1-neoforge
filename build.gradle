@@ -1,0 +1,37 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+// 版本号命名规则：模组版本-游戏版本，如 0.72.2-1.21.1。
+// 模组版本三段：首位 0 = 测试版；72 = 第 72 个小版本；末位 = 同一件事连续改到第几个版本。
+// 继续改同一件事：末位 +1（0.72.2 → 0.72.3）；开始做新东西：小版本 +1、末位归 0（0.72.2 → 0.73.0）。
+// 完整版本串 = 干净的模组版本-游戏版本（按 -rNN 结尾剥离平台自动追加的轮次计数，交付名只保留用户规则）
+ext.modFullVersion = "${mod_version.replaceAll(/-r\d+$/, '')}-${minecraft_version}"
+version = modFullVersion
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = project.neo_version
+    runs { client { client() }; server { server(); programArgument '--nogui' } }
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+}
+repositories {
+    mavenCentral()
+    maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+}
+dependencies {
+    implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
+    // JEI 只做编译期依赖（可选联动）：装了 JEI 才生效，成品 jar 不含 JEI
+    compileOnly files('libs/jei-1.21.1-neoforge-19.71.0.475.jar')
+    compileOnly files('libs/curios-neoforge-9.5.1+1.21.1.jar')
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+processResources {
+    def props = [minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+                 neo_version: neo_version, loader_version_range: loader_version_range,
+                 mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: modFullVersion]
+    inputs.properties props
+    filteringCharset = 'UTF-8'
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}
