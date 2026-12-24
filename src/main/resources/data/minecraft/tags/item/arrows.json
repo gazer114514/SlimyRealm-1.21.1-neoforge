@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "slimyrealm:grenade_arrow",
+    "slimyrealm:explosive_arrow",
+    "slimyrealm:frozen_arrow",
+    "slimyrealm:water_arrow"
+  ]
+}
